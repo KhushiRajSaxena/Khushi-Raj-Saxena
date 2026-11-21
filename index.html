@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Khushi Raj Saxena — Data Analyst → Data Scientist</title>
+  <meta name="description" content="Portfolio of Khushi Raj Saxena: data analyst moving into data science. Python, SQL, Power BI, machine learning." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { theme: { extend: { fontFamily: { sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'] } } } }</script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="font-sans antialiased">
+
+<!-- SVG defs: glassy iridescent 4-point star -->
+<svg width="0" height="0" class="absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="iri" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".95"/>
+      <stop offset=".3" stop-color="#b9ccff" stop-opacity=".8"/>
+      <stop offset=".65" stop-color="#6f8dff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#d6c8ff" stop-opacity=".8"/>
+    </linearGradient>
+    <linearGradient id="iri-edge" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#8ea6ff"/>
+    </linearGradient>
+    <symbol id="star" viewBox="0 0 100 100"><path d="M50 2C53 36 64 47 98 50C64 53 53 64 50 98C47 64 36 53 2 50C36 47 47 36 50 2Z" fill="url(#iri)" stroke="url(#iri-edge)" stroke-width="1.2"/></symbol>
+  </defs>
+</svg>
+
+<!-- 1. NAVBAR: full-width at top, collapses to a centred pill on scroll -->
+<header class="fixed top-3 inset-x-0 z-50 px-3 md:px-4 pointer-events-none">
+  <nav id="nav" class="nav pointer-events-auto mx-auto flex items-center justify-between">
+    <a href="#top" class="logo" aria-label="Home"><img src="images/atom.png" alt="" class="w-6 h-6" /></a>
+    <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+      <a href="#work" class="nav-link">Selected Work</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+    </div>
+    <a href="mailto:khushivishishtsaxena12@gmail.com" class="btn-pill btn-sm">Get in touch <span aria-hidden="true">›</span></a>
+  </nav>
+</header>
+
+<!-- 2. HERO: fixed behind the page, scales + fades out as you scroll -->
+<section id="hero" class="fixed inset-x-0 top-0 h-screen z-0 pt-[64px] px-3 md:px-4 pb-3">
+  <div id="top" class="hero-card relative h-full rounded-3xl overflow-hidden flex flex-col">
+    <p class="px-6 md:px-10 pt-6 text-xs font-medium muted">Based in Pune, India</p>
+
+    <div class="relative flex-1 flex flex-col items-center justify-center text-center px-5">
+      <!-- SWAP: hero illustrations live in images/data-science.png and images/atom.png -->
+      <img src="images/data-science.png" alt="" aria-hidden="true" class="sparkle sparkle-l" />
+      <img src="images/atom.png" alt="" aria-hidden="true" class="sparkle sparkle-r" />
+
+      <!-- SWAP: replace images/portrait.jpg to change the avatar -->
+      <img src="images/portrait.jpg" alt="Khushi Raj Saxena" class="avatar" />
+      <p class="relative mt-3 text-base md:text-lg muted">Hey, I'm Khushi</p>
+      <h1 class="headline relative mt-2">Data Analyst<br/>moving into Data Science,<br/>turning raw data into decisions</h1>
+      <a href="mailto:khushivishishtsaxena12@gmail.com" class="btn-pill relative mt-7">Get in touch <span aria-hidden="true">›</span></a>
+
+      <p class="hero-note">I clean, model and visualise data with Python, SQL &amp; Power BI — from EDA to deployed ML apps.</p>
+    </div>
+
+    <!-- Tools / companies ticker -->
+    <div class="ticker">
+      <div class="ticker-track">
+        <span>Physics Wallah</span><i></i><span>GeeksforGeeks</span><i></i><span>CodTech</span><i></i><span>Deloitte · Forage</span><i></i><span>Python</span><i></i><span>SQL</span><i></i><span>Power BI</span><i></i><span>Scikit-learn</span><i></i><span>XGBoost</span><i></i><span>Streamlit</span><i></i><span>FastAPI</span><i></i><span>LangGraph</span><i></i>
+        <span aria-hidden="true">Physics Wallah</span><i></i><span aria-hidden="true">GeeksforGeeks</span><i></i><span aria-hidden="true">CodTech</span><i></i><span aria-hidden="true">Deloitte · Forage</span><i></i><span aria-hidden="true">Python</span><i></i><span aria-hidden="true">SQL</span><i></i><span aria-hidden="true">Power BI</span><i></i><span aria-hidden="true">Scikit-learn</span><i></i><span aria-hidden="true">XGBoost</span><i></i><span aria-hidden="true">Streamlit</span><i></i><span aria-hidden="true">FastAPI</span><i></i><span aria-hidden="true">LangGraph</span><i></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Spacer: one screen of scroll while the hero fades -->
+<div aria-hidden="true" class="h-screen pointer-events-none"></div>
+
+<main class="relative z-10">
+<!-- 3. SELECTED WORK: editorial text pins in the centre, cards scroll over it -->
+<section id="work" class="relative">
+  <div class="sticky top-0 h-screen grid place-items-center px-5 pointer-events-none">
+    <h2 class="editorial">I clean the data,<br/>build models that hold up<br/>and ship insights that move the business</h2>
+  </div>
+
+  <div class="relative z-10 -mt-[100vh] pt-[120vh] pb-[40vh] max-w-6xl mx-auto px-4 md:px-6">
+    <div class="grid md:grid-cols-2 gap-6 md:gap-10 items-start">
+      <article class="pcard pcard-light">
+        <div class="pimg fb-1">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&q=80&auto=format&fit=crop" alt="Analytics dashboard" loading="lazy" onerror="this.remove()" />
+          <a href="https://github.com/KhushiRajSaxena" target="_blank" rel="noopener" class="arrow-btn" aria-label="Open ChurnGuard">↗</a>
+          <div class="ptags"><span>Machine Learning</span><span>Streamlit</span></div>
+        </div>
+        <div class="pbody">
+          <div class="ptitle"><h3>ChurnGuard</h3><span>Data Scientist</span></div>
+          <p>Churn pipeline on 7,000+ Telco records — ROC-AUC 0.843, deployed on Streamlit with a fairness audit and CI.</p>
+        </div>
+      </article>
+
+      <article class="pcard pcard-dark md:mt-[30vh]">
+        <div class="pimg fb-2">
+          <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1600&q=80&auto=format&fit=crop" alt="Airplane wing above clouds" loading="lazy" onerror="this.remove()" />
+          <a href="https://github.com/KhushiRajSaxena" target="_blank" rel="noopener" class="arrow-btn" aria-label="Open AI Travel Planner">↗</a>
+          <div class="ptags"><span>Multi-Agent AI</span><span>FastAPI</span></div>
+        </div>
+        <div class="pbody">
+          <div class="ptitle"><h3>AI Travel Planner</h3><span>Builder</span></div>
+          <p>Orchestrator + flight, stay and activity agents in budget-aware revision cycles, built with LangGraph and Next.js.</p>
+        </div>
+      </article>
+
+      <article class="pcard pcard-dark md:mt-[10vh]">
+        <div class="pimg fb-3">
+          <img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=1600&q=80&auto=format&fit=crop" alt="Rows of young crops" loading="lazy" onerror="this.remove()" />
+          <a href="https://github.com/KhushiRajSaxena" target="_blank" rel="noopener" class="arrow-btn" aria-label="Open Crop Recommendation">↗</a>
+          <div class="ptags"><span>Classification</span><span>Gradient Boosting</span></div>
+        </div>
+        <div class="pbody">
+          <div class="ptitle"><h3>Crop Recommendation</h3><span>ML Engineer</span></div>
+          <p>Recommends crops from soil nutrients, climate and season — validated with confusion matrices and 3D plots.</p>
+        </div>
+      </article>
+
+      <article class="pcard pcard-light md:mt-[40vh]">
+        <div class="pimg fb-4">
+          <img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=1600&q=80&auto=format&fit=crop" alt="Ballot being cast into a box" loading="lazy" onerror="this.remove()" />
+          <a href="https://github.com/KhushiRajSaxena" target="_blank" rel="noopener" class="arrow-btn" aria-label="Open E-Voting System">↗</a>
+          <div class="ptags"><span>Python · Tkinter</span><span>MySQL</span></div>
+        </div>
+        <div class="pbody">
+          <div class="ptitle"><h3>E-Voting System</h3><span>Developer</span></div>
+          <p>Digital voting platform that records, stores and counts votes securely on a relational MySQL backend.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- Black circle reveal: grows from bottom-centre as the dark zone scrolls in -->
+<div id="reveal" aria-hidden="true" class="fixed inset-0 pointer-events-none z-[15] bg-black"></div>
+
+<!-- Dark zone -->
+<div id="dark" class="relative z-20 text-white">
+
+<!-- 4. ABOUT -->
+<section id="about" class="max-w-6xl mx-auto px-4 md:px-6 pt-[45vh] pb-24 scroll-mt-0">
+  <div class="grid md:grid-cols-[1fr_18rem] gap-10 md:gap-16 items-start">
+    <div>
+      <span class="label">About me</span>
+      <h2 class="mt-6 text-4xl md:text-6xl font-bold leading-[1.05]">I'm a Data Analyst who makes data make decisions.</h2>
+      <p class="mt-8 dim text-lg max-w-2xl">B.Tech graduate (CGPA 8.5) working as an IT Associate in Data Analytics at Physics Wallah — cleaning data for 300+ students, analysing NPS feedback and supporting ML-based learning-module validation.</p>
+      <p class="mt-4 dim text-lg max-w-2xl">Off the clock I build churn models, multi-agent systems and dashboards, and write technical content for developers.</p>
+      <p class="mt-6 text-sm dim">Python · SQL · R · Power BI · Pandas · Scikit-learn · XGBoost · Streamlit · FastAPI · LangGraph · PostgreSQL · MongoDB</p>
+      <div class="mt-12 grid grid-cols-3 gap-6 max-w-xl">
+        <div><p class="stat-n">1+</p><p class="stat-l">Years in data analytics</p></div>
+        <div><p class="stat-n">5</p><p class="stat-l">Projects built &amp; shipped</p></div>
+        <div><p class="stat-n">0.843</p><p class="stat-l">ROC-AUC on churn model</p></div>
+      </div>
+    </div>
+    <div class="relative">
+      <span class="label absolute top-3 left-3 z-10">Pune · 18.52° N, 73.86° E</span>
+      <!-- SWAP: replace images/portrait.jpg to change -->
+      <img src="images/portrait.jpg" alt="Portrait of Khushi Raj Saxena" class="portrait w-full aspect-[3/4] object-cover rounded-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- 5. ACHIEVEMENTS & EXPERIENCE -->
+<section id="achievements" class="max-w-6xl mx-auto px-4 md:px-6 py-24">
+  <span class="label">Achievements &amp; Experience</span>
+  <div class="mt-8">
+    <a class="drow" href="https://www.linkedin.com/in/khushi-raj-saxena-95b360240" target="_blank" rel="noopener"><span class="drow-t">Physics Wallah — IT Associate, Data Analytics <em>↗</em></span><span class="drow-m">Feb 2025 – Present</span></a>
+    <a class="drow" href="https://www.linkedin.com/in/khushi-raj-saxena-95b360240" target="_blank" rel="noopener"><span class="drow-t">CodTech IT Solutions — Web Development Intern <em>↗</em></span><span class="drow-m">Aug – Sep 2024</span></a>
+    <a class="drow" href="https://www.linkedin.com/in/khushi-raj-saxena-95b360240" target="_blank" rel="noopener"><span class="drow-t">GeeksforGeeks — Technical Content Writer <em>↗</em></span><span class="drow-m">May – Jul 2024 · Freelance</span></a>
+    <div class="drow"><span class="drow-t">Deloitte Australia — Data Analytics Job Simulation</span><span class="drow-m">2026 · Certificate</span></div>
+    <div class="drow"><span class="drow-t">Agresita 2023 &amp; Avesh 2023 Tech Fests</span><span class="drow-m">Mar &amp; May 2023 · Competition</span></div>
+    <div class="drow"><span class="drow-t">CSI Coding Contest — SSIPMT Raipur</span><span class="drow-m">Nov 2022 · Competition</span></div>
+    <div class="drow"><span class="drow-t">B.Tech — SSIPMT Raipur</span><span class="drow-m">2021 – 2025 · CGPA 8.5</span></div>
+  </div>
+</section>
+
+<!-- 6. DIAGONAL SHOWCASE -->
+<section class="showcase" aria-label="Project previews">
+  <div class="tilt">
+    <div class="srow"><div class="strack">
+      <div class="scard fb-1"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-3"><img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-2"><img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-4"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-1"><img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-3"><img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-2"><img src="https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-4"><img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+    </div></div>
+    <div class="srow rev"><div class="strack">
+      <div class="scard fb-2"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-4"><img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-1"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-3"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-2"><img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-4"><img src="https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-1"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-3"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+    </div></div>
+    <div class="srow"><div class="strack">
+      <div class="scard fb-3"><img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-1"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-4"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-2"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-3"><img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-1"><img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-4"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+      <div class="scard fb-2"><img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=800&q=70&auto=format&fit=crop" alt="" onerror="this.remove()"></div>
+    </div></div>
+  </div>
+  <a href="mailto:khushivishishtsaxena12@gmail.com" class="btn-white">Get in touch <span aria-hidden="true">›</span></a>
+</section>
+
+<!-- 7. FOOTER -->
+<footer class="px-4 md:px-6 py-6">
+  <div class="max-w-6xl mx-auto flex flex-wrap items-center justify-between gap-4">
+    <div class="flex items-center gap-4">
+      <a href="https://www.linkedin.com/in/khushi-raj-saxena-95b360240" target="_blank" rel="noopener" class="soc" aria-label="LinkedIn">in</a>
+      <a href="https://github.com/KhushiRajSaxena" target="_blank" rel="noopener" class="soc" aria-label="GitHub">GH</a>
+    </div>
+    <div class="flex items-center gap-2">
+      <a href="mailto:khushivishishtsaxena12@gmail.com" class="mail-pill">khushivishishtsaxena12@gmail.com</a>
+      <button data-copy class="mail-pill">Copy email</button>
+    </div>
+  </div>
+  <p class="mt-6 text-center text-xs dim">© <span id="year">2026</span> Khushi Raj Saxena · Built in Pune</p>
+</footer>
+</div>
+
+<div id="toast" role="status" aria-live="polite">Copied!</div>
+<script src="script.js"></script>
+</body>
+</html>
