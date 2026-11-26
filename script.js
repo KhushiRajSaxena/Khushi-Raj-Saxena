@@ -19,6 +19,13 @@ async function copyEmail(btn) {
 }
 
 document.querySelectorAll('[data-copy]').forEach(b => b.addEventListener('click', () => copyEmail(b)));
+// Whole project card opens the project (uses the card's arrow link)
+document.querySelectorAll('.pcard').forEach(card => {
+  const link = card.querySelector('.arrow-btn');
+  if (!link) return;
+  card.addEventListener('click', e => { if (!e.target.closest('a')) window.open(link.href, '_blank', 'noopener'); });
+});
+
 document.getElementById('year').textContent = new Date().getFullYear();
 
 /* Scroll choreography */
